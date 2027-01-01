@@ -1,0 +1,258 @@
+{
+  "description": "Source-bound excerpts, not entire original artifacts. Original member hashes identify the inspected source, not this derived file. Private source locations retained in the review register.",
+  "excerpts": [
+    {
+      "source_id": "P01",
+      "source_member_sha256": "4eb51a544ee9c868f18ffd55c1e94c7d42976490bda6bc964309f49fafc46270",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": {
+        "renderedFrames": 20712,
+        "fullEpisodeRendered": true,
+        "outputSha256": "56a1ab1278168b87e33821cad30b9d5d60de1532ea5c26a14472707720828cbd",
+        "releaseQualified": false,
+        "elapsedSeconds": 144.6427200229955,
+        "assembledNativeReceipt": {
+          "videoProfile": {
+            "width": 1280,
+            "height": 720,
+            "fps": 60
+          },
+          "originalAudioSha256": "bc0759693ce838ac696615d65e8119f25fbb7f01fe53a062dcb4d13a6ab0d628",
+          "originalEndPcmSample": 8284800
+        }
+      }
+    },
+    {
+      "source_id": "P02",
+      "source_member_sha256": "14f6d0c4fa50a681fac56ab00e09bc5c19177558e06ab68c8cf85b52f63e6b60",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": {
+        "renderedFrames": 20712,
+        "fullEpisodeRendered": true,
+        "outputSha256": "56a1ab1278168b87e33821cad30b9d5d60de1532ea5c26a14472707720828cbd",
+        "releaseQualified": false,
+        "fullOriginalPcmInputFrames": 8284800
+      }
+    },
+    {
+      "source_id": "P03",
+      "source_member_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": "0"
+    },
+    {
+      "source_id": "P04",
+      "source_member_sha256": "16a1c9e97d2a4f625603a1e0d9841e330bd85e662135ed7ae6d70892cdeb2583",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": {
+        "audioSha256": "bc0759693ce838ac696615d65e8119f25fbb7f01fe53a062dcb4d13a6ab0d628",
+        "sourceUnitCount": 48,
+        "runPerformed": true,
+        "pcmFrames": 8284800,
+        "syntheticTimingGenerated": false,
+        "ownerListeningApproved": false,
+        "productionApproved": false
+      }
+    },
+    {
+      "source_id": "P05",
+      "source_member_sha256": "8ce63c5d8ca057e915d97c28d112c75f665fa8224a9720fdc76a4e69acf9974b",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": [
+        {
+          "id": "ep001t_p01",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p02",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p03",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p04",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p05",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p06",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p07",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p08",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p09",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p10",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p11",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p12",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p13",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p14",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p15",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p16",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p17",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p18",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p19",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p20",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p21",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p22",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p23",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p24",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p25",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p26",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p27",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p28",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p29",
+          "status": "verified",
+          "historyGraphVerified": true
+        },
+        {
+          "id": "ep001t_p30",
+          "status": "verified",
+          "historyGraphVerified": true
+        }
+      ]
+    },
+    {
+      "source_id": "P06",
+      "source_member_sha256": "4e7a6e4088ab00c6b029c0c8e1a5509d937ff81d3754dc76761d05e0e68329a3",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": {
+        "status": "CAP4_ACTUAL_LISTENING_REQUIRED",
+        "requestCount": 8,
+        "actualGainPercent": 44.81113534593717,
+        "processingTimeReductionPercent": 30.94427754433943,
+        "actualListeningRequired": true,
+        "productionChangesApplied": false,
+        "runs": {
+          "control": {
+            "batchCap": 3,
+            "wallSeconds": 100.193,
+            "requests": 8,
+            "tasks": 3,
+            "nativeCertified": true
+          },
+          "candidate": {
+            "batchCap": 4,
+            "wallSeconds": 69.189,
+            "requests": 8,
+            "tasks": 2,
+            "nativeCertified": true
+          }
+        }
+      }
+    },
+    {
+      "source_id": "P07",
+      "source_member_sha256": "246142720df708a02c78404efd6d116ae376cf587e3e48a8dd121abb17710514",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": {
+        "actualControlWallSeconds": 100.193,
+        "actualCandidateWallSeconds": 69.189,
+        "actualGainPercent": 44.810591278960544,
+        "ownerListeningApproved": true,
+        "completedAudioAndTopologyVerified": true,
+        "productionReleaseApproved": false,
+        "episodeProcessingAuthorized": false
+      }
+    }
+  ]
+}

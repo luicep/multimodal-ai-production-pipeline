@@ -1,0 +1,5 @@
+{"stage": "VERIFYING", "completedFrames": 0, "totalFrames": 20712}
+{"stage": "SEGMENT_VERIFIED", "completedSegments": 1, "totalSegments": 2, "completedFrames": 9444, "totalFrames": 20712, "reused": false}
+{"stage": "SEGMENT_VERIFIED", "completedSegments": 2, "totalSegments": 2, "completedFrames": 20712, "totalFrames": 20712, "reused": false}
+{"stage": "PUBLISHING", "completedFrames": 20712, "totalFrames": 20712}
+Elapsed: 144.6427200229955

@@ -1,0 +1,24 @@
+{
+  "qualification": "Sanitized summary of historical repository records, not newly executed tests. Original records and full instructions remain private. Source fingerprints identify the underlying records; they do not independently establish the results.",
+  "original_selected_record_sha256": "87803f3c7712afc88223313ddb48b5d7dd706bcca5d89eef85c44e09c830c80e",
+  "source_git_blob_shas": [
+    "3f3e1502afefd60d34a0d40975bb5e58377f50ca",
+    "23cc5eb1f456313d2d7dd567d9463a7fa6eab404",
+    "a34e692201ff2966c35d8ce0341a48a2893845e3",
+    "5c23b48d4c989fe6f0d0a5c788a9fb2f67ee4998",
+    "d00cabf96c84f44f87d7e7d87e24ea8d91fd78ee",
+    "7ba70652bd26ae003096bf686e65994be01c5103",
+    "526370648d3ba4e98edd862b855f0b9296ef2c2a",
+    "f425b9dd81a2334b976b3e3fb2d20a7c6ec9f63a",
+    "94583e5aa5b30f3b6242e84ae4e4c4cf59d5ad10",
+    "af8ec193438e3dc7cf55152a7502bdde09224ebe",
+    "39394f8f148b47e99d7509043f333e4f82a657f4"
+  ],
+  "summary": [
+    "Versioned authoring instructions constrain source fidelity and structure. Exact instructions withheld.",
+    "Visual research compared quality, consistency and composition across candidate workflows. Recorded 24 scene/graph comparisons and 13 guide comparisons; offline parity does not establish artistic quality.",
+    "Ten reviewed comparisons produced five accepted, two partial, two failed and one ungraded result. Specific tested control combinations and retained defaults withheld.",
+    "An archived framing exploration recorded 13 versus 3; the candidate/model combination is withheld.",
+    "Speech research evaluated consistency and delivery; instruction and reference content withheld."
+  ]
+}

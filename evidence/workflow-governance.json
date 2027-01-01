@@ -1,0 +1,11 @@
+{
+  "qualification": "Public summary of the owner’s GitHub-centered engineering practices. Source material and proprietary project instructions remain private.",
+  "project_scope": "Multimodal authoring, asset compatibility, rendering and measured quality review.",
+  "documented_controls": [
+    "Version requirements and accepted decisions in GitHub.",
+    "Review active standards before planning and execution.",
+    "Scope approved changes and preserve accepted inputs.",
+    "Validate against relevant evidence and record measured results separately from simulations.",
+    "Record reusable lessons, remaining limitations and rollback requirements."
+  ]
+}

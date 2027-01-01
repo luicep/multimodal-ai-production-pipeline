@@ -1,0 +1,4 @@
+PASS: evidence integrity
+PASS: long render frame count and 60-fps equivalent duration
+PASS: separate audio receipt duration agrees within 10 ms
+PASS: earlier render rate recomputed

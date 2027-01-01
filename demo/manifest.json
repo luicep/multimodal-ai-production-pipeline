@@ -1,0 +1,31 @@
+{
+  "scope": "Owner-approved excerpts of actual rendered production; web-optimized video copies with original encoded narration retained. Not a full-render benchmark or model-by-model qualification.",
+  "clips": {
+    "experimentation.mp4": {
+      "duration_seconds": 19.233333,
+      "resolution": [
+        1280,
+        720
+      ],
+      "frame_rate": "60/1",
+      "video_frames": 1154,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_sample_rate_hz": 24000,
+      "sha256": "685ce04891a92dd9868df974e2222109b05bf3409f9b7986fe7409af4c11de5c"
+    },
+    "research.mp4": {
+      "duration_seconds": 17.3,
+      "resolution": [
+        1280,
+        720
+      ],
+      "frame_rate": "60/1",
+      "video_frames": 1038,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_sample_rate_hz": 24000,
+      "sha256": "6a1244814b092c345032db5347c33a9c3b0294535e2d909e5a8e7e516ec608f0"
+    }
+  }
+}

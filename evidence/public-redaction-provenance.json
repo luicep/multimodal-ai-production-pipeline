@@ -1,0 +1,6 @@
+{
+  "file": "previous/current-installation.json",
+  "original_sha256": "045822f11fd6b0649cc222a96b216efa043694404fb046bca79471ea6a3822dd",
+  "sanitized_sha256": "da7ae7ac75280bc7e5d804bd55e5bcc8fbe7a70f726a89b13d90cebc0e83cc05",
+  "change": "Only private launcher name withheld; listed original source file fingerprints and measurements are unchanged."
+}

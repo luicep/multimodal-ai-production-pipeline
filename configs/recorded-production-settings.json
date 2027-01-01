@@ -1,0 +1,18 @@
+{
+  "scope": "Sanitized summary checked against two current primary repository records on Dec 31, 2026. Owner-reported physical technical completion, not independent retrieval of full original MP4 or playback approval. Private source and media remain private.",
+  "source": "../evidence/current-production-status.json",
+  "configuration": {
+    "speech_engine": "Speech generation (exact production selection withheld)",
+    "image_generation_route": "Cloud-generated input assets; exact creative model configuration withheld",
+    "render_gpu": "single Radeon AI PRO R9700",
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "caption_enabled": false,
+    "source_images": 235,
+    "rendered_frames": 481867,
+    "elapsed_seconds": 904,
+    "owner_reported_video_bytes": 10420836461,
+    "reported_realtime_speed": 8.884
+  }
+}

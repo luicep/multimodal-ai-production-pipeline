@@ -1,0 +1,60 @@
+{
+  "render": {
+    "video_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 60
+    },
+    "frames": 20712,
+    "media_seconds": 345.2,
+    "elapsed_seconds": 144.6427200229955,
+    "media_per_wall_second": 2.3865701636772294,
+    "second_receipt_exit_code": 0,
+    "output_hash_matches": true,
+    "source_audio_hash_matches_ctc": true,
+    "release_qualified": false,
+    "sources": [
+      "P01",
+      "P02",
+      "P03",
+      "P04"
+    ]
+  },
+  "alignment": {
+    "source_units": 48,
+    "pcm_frames": 8284800,
+    "run_performed": true,
+    "synthetic_timing_generated": false,
+    "owner_listening_approved": false,
+    "image_history_verified": 30,
+    "sources": [
+      "P04",
+      "P05"
+    ]
+  },
+  "audio_optimization": {
+    "control_batch_cap": 3,
+    "candidate_batch_cap": 4,
+    "requests": 8,
+    "control_seconds": 100.193,
+    "candidate_seconds": 69.189,
+    "throughput_gain_percent": 44.810591278960544,
+    "elapsed_reduction_percent": 30.94427754433943,
+    "owner_listening_approved": true,
+    "production_release_approved": false,
+    "sources": [
+      "P06",
+      "P07"
+    ]
+  },
+  "parity_audit": {
+    "files": 9361,
+    "module_groups": 595,
+    "exact_match_available": 559,
+    "local_only_candidates": 25,
+    "original_only_candidates": 11,
+    "execution_receipts": 640,
+    "source": "P08",
+    "qualification": "comparison inventory, not operational parity"
+  }
+}

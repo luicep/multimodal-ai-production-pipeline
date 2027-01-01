@@ -1,0 +1,21 @@
+{
+  "qualification": "Sanitized summary of historical repository records, not newly executed tests. Original records and full instructions remain private. Source fingerprints identify the underlying records; they do not independently establish the results.",
+  "original_selected_record_sha256": "c3c7036f1400310aedfc65a673471c50cc2ed4c494de8ecf098aaec326c75be8",
+  "source_git_blob_shas": [
+    "62a3dcbf4611a1e23f654e1a1d5da5d29107f34a",
+    "c577cb0df5313ff85a6553361a5613ef0130d125",
+    "fefabcfd8124fe567f28daa3e204d79f6ca3550c",
+    "096d67919b83c592cd8f42006627ae959d37366e",
+    "f69edabe4f17bab16b5eef01bdb9dc4f4c437173",
+    "a34e692201ff2966c35d8ce0341a48a2893845e3",
+    "4afd58965b7c30b4fa6652ac277d135667658c48",
+    "07eaff57fc0e0744c778ebd25dc7da16e1258085"
+  ],
+  "summary": [
+    "Historical full workload: 481,867 frames, 235 images, 8,031.12 seconds of media, 904 seconds recorded processing (8.88x real time). Playback and release remain unverified.",
+    "Historical integration tests: 179 suite results with two optional skips, 79 focused reruns. Audio compatibility does not establish end-to-end media qualification.",
+    "Controlled narration comparison: 100.193 s to 69.189 s. Decoder probe: 21.80 s to 3.82 s. Recorded rendering comparisons: single 18.52, managed 21.86, independent 23.99 (see case study for units and scope).",
+    "Sound-design research recorded 371 events and 62 ambience entries. Planning metadata is not audible-output proof.",
+    "Image provider selection exposed API options, execution mode and explicit paid-execution consent. Original project implementation and creative content withheld."
+  ]
+}

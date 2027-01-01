@@ -1,0 +1,68 @@
+{
+  "attention_screening": {
+    "source_sha256": "3617ef0f74574d63bdd84852560808fb6142aa99296782434e63b16ae82b7f12",
+    "limitations": [
+      "one run per configuration; includes first-request kernel initialization",
+      "native sampling may yield different duration even with identical seed",
+      "SDPA configuration does not identify actual dispatched attention kernel",
+      "no production or continuity admission"
+    ],
+    "configurations": [
+      {
+        "attention": "eager",
+        "audioSeconds": 121.92,
+        "wallSecondsAfterBothReady": 52.336,
+        "aggregateAudioPerWallSecond": 2.3296,
+        "productionApproved": false
+      },
+      {
+        "attention": "sdpa",
+        "audioSeconds": 117.12,
+        "wallSecondsAfterBothReady": 45.432,
+        "aggregateAudioPerWallSecond": 2.5779,
+        "productionApproved": false
+      }
+    ]
+  },
+  "batch_screening": {
+    "source_sha256": "cdb7b63fb55019534887e5bf577eac498fd990b846fcadfe53e38c0e816be87f",
+    "limitations": [
+      "same three requests replicated on each GPU for balanced measurement; not six unique source requests",
+      "one run per configuration; includes first-request kernel initialization and worker exit",
+      "batched random sampling is not identical to singleton sampling; listen for word accuracy, voice and completion",
+      "SDPA dispatch kernel not profiled",
+      "no production or continuity admission"
+    ],
+    "configurations": [
+      {
+        "batchSizeLimit": 1,
+        "audioSeconds": 201.76,
+        "wallSecondsAfterBothReady": 68.047,
+        "aggregateAudioPerWallSecond": 2.965,
+        "productionApproved": false
+      },
+      {
+        "batchSizeLimit": 2,
+        "audioSeconds": 209.12,
+        "wallSecondsAfterBothReady": 51.335,
+        "aggregateAudioPerWallSecond": 4.0736,
+        "productionApproved": false
+      },
+      {
+        "batchSizeLimit": 3,
+        "audioSeconds": 185.52,
+        "wallSecondsAfterBothReady": 34.926,
+        "aggregateAudioPerWallSecond": 5.3119,
+        "productionApproved": false
+      }
+    ]
+  },
+  "audition": {
+    "source_sha256": "5e4dafaf5a56375b7a2eaf90b66c38f77cd68b2a203583425998dee4b6ca8fa8",
+    "completedTakes": 6,
+    "requestedTakes": 6,
+    "audioSeconds": 424.0,
+    "productionApproved": false,
+    "status": "AUDITION_LISTENING_PENDING"
+  }
+}

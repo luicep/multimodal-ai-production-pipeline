@@ -1,0 +1,14 @@
+Offline verification of collected evidence (not a live system test)
+PASS: evidence file integrity (4 files)
+PASS: three render records agree on output SHA-256
+PASS: native render original audio hash agrees with CTC excerpt
+PASS: original PCM frame counts agree
+PASS: rendered frame counts agree
+PASS: render speed recomputed from frames, fps and elapsed time
+  1280x720 @ 60 fps | 20712 frames | 345.2 media seconds | 144.643 wall seconds | 2.39x real time
+PASS: 30 verified image-history entries
+  CTC source units: 48
+PASS: audio elapsed reduction and request-rate change recomputed
+  cap 3: 100.193 s | cap 4: 69.189 s | 30.94% less time | 44.81% higher request rate
+PASS: receipts explicitly do not authorize production release
+This verifies archived result consistency, not another rendering or listening test.

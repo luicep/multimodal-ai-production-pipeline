@@ -1,0 +1,62 @@
+{
+  "source": "C01",
+  "observed_date_local": "2026-12-26",
+  "files": [
+    {
+      "file": "local production launcher (name withheld)",
+      "sha256": "521ab5013825f424a85c75be971363d6f992652ab4c0c1ee5a7c83e2a55aa4fc",
+      "bytes": 1172
+    },
+    {
+      "file": "production.py",
+      "sha256": "468ca79dd25801d42e7cc6e69248066f82caa903b6dec4a65312c2cd486d4eac",
+      "bytes": 13493,
+      "top_level_symbols": [
+        "require",
+        "read",
+        "digest",
+        "inventory",
+        "save",
+        "owned",
+        "Production",
+        "main"
+      ]
+    },
+    {
+      "file": "verify_source.py",
+      "sha256": "5cd40b8067bb0cabb14b84aa5026432c10bdd9cca1ccce506aaa2584b7213a64",
+      "bytes": 933,
+      "top_level_symbols": []
+    },
+    {
+      "file": "native.local.json",
+      "sha256": "712e25499df157792f234b9dad54f763c4f067c39390d9e01e9cccbe85b4272e",
+      "bytes": 295
+    },
+    {
+      "file": "render_service.py",
+      "sha256": "faaf2fa1fa433c93f4b54a59b1bcf77984a45fc3b208bf3dc74b7ca8861c4edf",
+      "bytes": 36912,
+      "top_level_symbols": [
+        "RenderRequestError",
+        "RenderCommand",
+        "RenderService"
+      ]
+    }
+  ],
+  "render_service_matches_earlier_original_archive": true,
+  "installed_render_receipt": {
+    "fullEpisodeRendered": true,
+    "releaseQualified": false,
+    "renderedFrames": 20712,
+    "outputSha256": "56a1ab1278168b87e33821cad30b9d5d60de1532ea5c26a14472707720828cbd",
+    "acceptedManifestSha256": "de5e88a67232eb74f2a46ea991cea27f71474801bf206142002497122affd223"
+  },
+  "matches_earlier_render_receipt": {
+    "renderedFrames": true,
+    "outputSha256": true,
+    "acceptedManifestSha256": true,
+    "releaseQualified": true
+  },
+  "qualification": "Source identity and existing receipt match only; no new rendering or production approval."
+}

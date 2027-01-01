@@ -1,0 +1,176 @@
+{
+  "audio_timing": {
+    "bytes": 2237,
+    "exact_documented_video_run_path": false,
+    "file_kind": "receipt",
+    "kind": "targeted production folder",
+    "modified": "2026-12-29T18:45:50-05:00",
+    "root": "root-65",
+    "selected_fields": [
+      {
+        "field": [
+          "samplerate"
+        ],
+        "value": 48000
+      },
+      {
+        "field": [
+          "channels"
+        ],
+        "value": 2
+      },
+      {
+        "field": [
+          "durationseconds"
+        ],
+        "value": 8031.12
+      }
+    ],
+    "sha256": "e4b677cfc71de036b5b00d29be1dc44f84ad47d14c4c04866a0eab32a56f7c2d"
+  },
+  "media_metadata": [
+    {
+      "bytes": 508043564,
+      "duration": 10584.24,
+      "exact_documented_video_run_path": false,
+      "kind": "wav",
+      "root": "root-9",
+      "size": 508043564,
+      "streams": [
+        {
+          "avg_frame_rate": "0/0",
+          "channels": 1,
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "24000"
+        }
+      ]
+    },
+    {
+      "bytes": 385716524,
+      "duration": 8035.76,
+      "exact_documented_video_run_path": false,
+      "kind": "wav",
+      "root": "root-25",
+      "size": 385716524,
+      "streams": [
+        {
+          "avg_frame_rate": "0/0",
+          "channels": 1,
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "24000"
+        }
+      ]
+    },
+    {
+      "bytes": 385493804,
+      "duration": 8031.12,
+      "exact_documented_video_run_path": false,
+      "kind": "wav",
+      "root": "root-25",
+      "size": 385493804,
+      "streams": [
+        {
+          "avg_frame_rate": "0/0",
+          "channels": 1,
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "24000"
+        }
+      ]
+    },
+    {
+      "bytes": 385493804,
+      "duration": 8031.12,
+      "exact_documented_video_run_path": false,
+      "kind": "wav",
+      "root": "root-25",
+      "size": 385493804,
+      "streams": [
+        {
+          "avg_frame_rate": "0/0",
+          "channels": 1,
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "24000"
+        }
+      ]
+    },
+    {
+      "bytes": 385493804,
+      "duration": 8031.12,
+      "exact_documented_video_run_path": false,
+      "kind": "wav",
+      "root": "root-42",
+      "size": 385493804,
+      "streams": [
+        {
+          "avg_frame_rate": "0/0",
+          "channels": 1,
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "24000"
+        }
+      ]
+    },
+    {
+      "bytes": 358813484,
+      "duration": 7475.28,
+      "exact_documented_video_run_path": false,
+      "kind": "wav",
+      "root": "root-25",
+      "size": 358813484,
+      "streams": [
+        {
+          "avg_frame_rate": "0/0",
+          "channels": 1,
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "24000"
+        }
+      ]
+    },
+    {
+      "bytes": 157912364,
+      "duration": 3289.84,
+      "exact_documented_video_run_path": false,
+      "kind": "wav",
+      "root": "root-9",
+      "size": 157912364,
+      "streams": [
+        {
+          "avg_frame_rate": "0/0",
+          "channels": 1,
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "sample_rate": "24000"
+        }
+      ]
+    }
+  ],
+  "render": {
+    "bytes": 851,
+    "exact_documented_video_run_path": false,
+    "file_kind": "receipt",
+    "kind": "targeted production folder",
+    "modified": "2026-12-29T20:22:41-05:00",
+    "root": "root-65",
+    "selected_fields": [
+      {
+        "field": [
+          "frames"
+        ],
+        "value": 481867
+      },
+      {
+        "field": [
+          "durationseconds"
+        ],
+        "value": 8031.116666666667
+      }
+    ],
+    "sha256": "c928e0e8d0d7c369a0e0d8263a9c4c8f65f549c2ca5ba4e5e5cb7d61075bbfe4"
+  },
+  "scope": "Separate local receipt excerpts; no final MP4 retrieved and no output hash link to audio metadata established."
+}

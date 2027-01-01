@@ -1,0 +1,37 @@
+{
+  "qualification": "Sanitized summary checked against two current primary repository records on Dec 31, 2026. Owner-reported physical technical completion, not independent retrieval of full original MP4 or playback approval. Private source and media remain private.",
+  "source_git_blob_shas": {
+    "cross_project_production_checkpoint": "62a3dcbf4611a1e23f654e1a1d5da5d29107f34a",
+    "studio_current_task": "fefabcfd8124fe567f28daa3e204d79f6ca3550c",
+    "current_architecture_readme": "9760166b80accda3fd3d289e51a2dba7abcd0162"
+  },
+  "date": "2026-12-29",
+  "current_production_configuration": {
+    "speech_engine": "MOSS",
+    "image_generation_route": "Cloud-generated input assets; exact creative model configuration withheld",
+    "render_gpu": "single Radeon AI PRO R9700",
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "caption_enabled": false,
+    "source_images": 235,
+    "rendered_frames": 481867,
+    "elapsed_seconds": 904,
+    "owner_reported_video_bytes": 10420836461,
+    "reported_realtime_speed": 8.884
+  },
+  "accepted_optimizations": [
+    "content-bound current-byte verification reuse",
+    "automatic CPU decoder threads",
+    "source-clock audio tail preservation",
+    "single-GPU route retained; short dual-GPU experiments not deployed"
+  ],
+  "derived_sound_pass": {
+    "reported_file_size": "9.9 GiB",
+    "recorded_events": 371,
+    "recorded_ambience_spans": 62,
+    "method": "stream copy original encoded video, attach derived audio mix",
+    "separate_from_original_narration": true
+  },
+  "scope": "Current original cloud-image route completed end-to-end technically for this one measured episode. Independent local image-generation route and generalized cloud/local handoffs require their own qualification; no blanket model/provider or playback claim."
+}
