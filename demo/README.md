@@ -5,14 +5,16 @@ These short excerpts show actual output delivered for a client project with a sp
 ### Research — 17 seconds
 Narration-led visual progression and detailed illustrations.
 
+[Open or download Research](research.mp4)
+
 https://github.com/user-attachments/assets/8aeb7145-67cd-44f3-93bd-ba412f505ad3
 
 ### Experimentation — 19 seconds
 Narration, visual effects and sustained scene composition.
 
-https://github.com/user-attachments/assets/ffb19262-2c7f-413c-a6ab-33e390d7d67b
+[Open or download Experimentation](experimentation.mp4)
 
-[Download Research](research.mp4) · [Download Experimentation](experimentation.mp4)
+https://github.com/user-attachments/assets/ffb19262-2c7f-413c-a6ab-33e390d7d67b
 
 Both samples retain 1280 × 720 resolution, 60 fps and the original encoded audio. Video was compressed for convenient public viewing; no scenes or narration were added or replaced.
 

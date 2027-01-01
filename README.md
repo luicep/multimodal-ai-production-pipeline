@@ -54,10 +54,14 @@ The creative style reflects this client's brief, not a limitation of the pipelin
 ### Research — 17 seconds
 Narration-led visual progression and detailed illustrations.
 
+[Open or download Research](demo/research.mp4)
+
 https://github.com/user-attachments/assets/8aeb7145-67cd-44f3-93bd-ba412f505ad3
 
 ### Experimentation — 19 seconds
 Narration, visual effects and sustained scene composition.
+
+[Open or download Experimentation](demo/experimentation.mp4)
 
 https://github.com/user-attachments/assets/ffb19262-2c7f-413c-a6ab-33e390d7d67b
 
@@ -90,7 +94,6 @@ I maintain planning, engineering standards and accepted decisions in GitHub. Eac
 - [Model and prompt research](evidence/prompt-and-research-records.json)
 - [Current completed production record](evidence/current-production-status.json)
 - [Long render evidence](evidence/full-render-receipts.json)
-- [Download Research](demo/research.mp4) · [Download Experimentation](demo/experimentation.mp4)
 
 Run the packaged evidence check with Python 3:
 
